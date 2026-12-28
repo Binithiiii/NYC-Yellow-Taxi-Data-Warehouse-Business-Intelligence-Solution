@@ -70,19 +70,13 @@ The analytical areas included:
 NYC-Yellow-Taxi-DWBI/
 │
 ├── ETL/
-│   └── DWBI_PROF_D1-4.ipynb
-│
-├── Data/
-│   └── README.md
-│
-├── SQL/
-│   └── README.md
-│
-├── PowerBI/
-│   └── README.md
-│
+│   └── ETL notebooks
+    └── ETL logs
+├── BI
 └── README.md
 ```
+All the datasets and data warehouse files can be taken from this
+https://drive.google.com/drive/folders/1lWT0nk4nF6Q0Uubg682GDkttyb2oML71?usp=share_link
 
 ## Dataset
 
